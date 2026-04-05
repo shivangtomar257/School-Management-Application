@@ -64,10 +64,6 @@ School-Management-Application/
 ```
 *(Structure may vary — update as per your actual project.)*
 
-## Screenshots
-
-_Add screenshots or GIFs of the application UI for a better preview._
-
 ## Contribution
 
 Contributions are welcome! To contribute:
